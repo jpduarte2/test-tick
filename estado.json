@@ -1,17 +1,7 @@
 {
   "versao": 3,
-  "ultimo_reconhecimento": "2026-11-29T18:45:03.640354+00:00",
+  "ultimo_reconhecimento": "2026-11-30T00:51:28.268493+00:00",
   "jogos": {
-    "f1d45741-7080-463d-b2e3-86ff69bb7112": {
-      "descricao": "FC Porto x Sporting CP",
-      "estado": "OPEN",
-      "fases": [],
-      "jogo_em": "2026-11-29T20:30:00.000000+00:00",
-      "seguir": false,
-      "venda_abre_em": "2026-11-11T10:00:00.000000+00:00",
-      "venda_online": true,
-      "venda_publico": true
-    },
     "910d6357-3389-4f58-a0ce-59f1065ac2c5": {
       "descricao": "FC Porto x Estrela Amadora",
       "estado": "OPEN",
