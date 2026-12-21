@@ -1,6 +1,6 @@
 {
   "versao": 3,
-  "ultimo_reconhecimento": "2026-12-21T10:20:31.100619+00:00",
+  "ultimo_reconhecimento": "2026-12-21T19:51:36.355637+00:00",
   "jogos": {
     "c4ded238-7d1a-445a-b740-80ad88882648": {
       "descricao": "FC Porto x CD Nacional",
@@ -29,6 +29,16 @@
       "jogo_em": "2027-01-24T00:00:00.000000+00:00",
       "seguir": true,
       "venda_abre_em": null,
+      "venda_online": true,
+      "venda_publico": true
+    },
+    "fa7e395b-fb4d-4ecf-bb93-e63f08d6e4ce": {
+      "descricao": "FC Porto x CD Mafra",
+      "estado": "SCHEDULED",
+      "fases": [],
+      "jogo_em": "2027-02-03T00:00:00.000000+00:00",
+      "seguir": true,
+      "venda_abre_em": null,
       "venda_online": false,
       "venda_publico": false
     },
@@ -39,8 +49,8 @@
       "jogo_em": "2027-02-07T00:00:00.000000+00:00",
       "seguir": true,
       "venda_abre_em": null,
-      "venda_online": false,
-      "venda_publico": false
+      "venda_online": true,
+      "venda_publico": true
     },
     "496dc969-1ccd-4652-9d05-71d095f7e2a4": {
       "descricao": "FC Porto x Casa Pia AC",
@@ -49,8 +59,8 @@
       "jogo_em": "2027-02-21T00:00:00.000000+00:00",
       "seguir": true,
       "venda_abre_em": null,
-      "venda_online": false,
-      "venda_publico": false
+      "venda_online": true,
+      "venda_publico": true
     },
     "bfcc8219-d4f1-47de-98fc-1dc7700a54d9": {
       "descricao": "FC Porto x Marítimo Madeira",
