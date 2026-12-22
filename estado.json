@@ -1,6 +1,6 @@
 {
   "versao": 3,
-  "ultimo_reconhecimento": "2026-12-22T08:23:19.182397+00:00",
+  "ultimo_reconhecimento": "2026-12-22T15:59:51.738746+00:00",
   "jogos": {
     "c4ded238-7d1a-445a-b740-80ad88882648": {
       "descricao": "FC Porto x CD Nacional",
@@ -24,11 +24,11 @@
     },
     "dacb0d5e-1f2c-405c-91f2-1e5f4e258850": {
       "descricao": "FC Porto x Rio Ave FC",
-      "estado": "SCHEDULED",
+      "estado": "OPEN",
       "fases": [],
       "jogo_em": "2027-01-24T00:00:00.000000+00:00",
-      "seguir": true,
-      "venda_abre_em": null,
+      "seguir": false,
+      "venda_abre_em": "2026-12-22T12:00:00.000000+00:00",
       "venda_online": true,
       "venda_publico": true
     },
@@ -44,21 +44,21 @@
     },
     "67a760a9-10bd-4e43-bd7f-35a8a7308b74": {
       "descricao": "FC Porto x Académico",
-      "estado": "SCHEDULED",
+      "estado": "OPEN",
       "fases": [],
       "jogo_em": "2027-02-07T00:00:00.000000+00:00",
-      "seguir": true,
-      "venda_abre_em": null,
+      "seguir": false,
+      "venda_abre_em": "2026-12-22T12:00:00.000000+00:00",
       "venda_online": true,
       "venda_publico": true
     },
     "496dc969-1ccd-4652-9d05-71d095f7e2a4": {
       "descricao": "FC Porto x Casa Pia AC",
-      "estado": "SCHEDULED",
+      "estado": "OPEN",
       "fases": [],
       "jogo_em": "2027-02-21T00:00:00.000000+00:00",
-      "seguir": true,
-      "venda_abre_em": null,
+      "seguir": false,
+      "venda_abre_em": "2026-12-22T12:00:00.000000+00:00",
       "venda_online": true,
       "venda_publico": true
     },
