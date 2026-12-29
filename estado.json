@@ -1,17 +1,7 @@
 {
   "versao": 3,
-  "ultimo_reconhecimento": "2026-12-28T18:09:39.995741+00:00",
+  "ultimo_reconhecimento": "2026-12-29T01:49:50.387446+00:00",
   "jogos": {
-    "c4ded238-7d1a-445a-b740-80ad88882648": {
-      "descricao": "FC Porto x CD Nacional",
-      "estado": "OPEN",
-      "fases": [],
-      "jogo_em": "2026-12-28T20:45:00.000000+00:00",
-      "seguir": false,
-      "venda_abre_em": "2026-09-24T17:00:00.000000+01:00",
-      "venda_online": true,
-      "venda_publico": true
-    },
     "5ac69d4b-7df4-463a-96c0-f229d6fe31b1": {
       "descricao": "FC Porto x Slavia Praha",
       "estado": "OPEN",
